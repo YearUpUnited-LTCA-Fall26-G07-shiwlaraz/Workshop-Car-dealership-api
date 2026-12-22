@@ -6,6 +6,7 @@ import com.pluralsight.dealership_api.repositories.VehicleRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
+import java.util.Optional;
 
 @Service
 public class VehicleService {
@@ -14,8 +15,28 @@ public class VehicleService {
     public VehicleService(VehicleRepository vehicleRepository) {
         this.vehicleRepository = vehicleRepository;
     }
-    public List<Vehicle> findAll() {
+    public List<Vehicle> getAllVehicles() {
         return vehicleRepository.findAll();
+    }
+    public Optional<Vehicle> getVehicleByVin(Long vin) {
+        return vehicleRepository.findById(vin);
+    }
+    public Vehicle addVehicle(Vehicle vehicle) {
+        return vehicleRepository.save(vehicle);
+    }
+    public Optional<Vehicle> updateVehicle(Long vin, Vehicle vehicle) {
+        if (vehicleRepository.existsById(vin)) {
+            vehicle.setVin(vin);
+            return Optional.of(vehicleRepository.save(vehicle));
+        }
+        return Optional.empty();
+    }
+    public boolean deleteVehicle(Long vin) {
+        if (vehicleRepository.existsById(vin)) {
+            vehicleRepository.deleteById(vin);
+            return true;
+        }
+        return false;
     }
 
 }
