@@ -1,0 +1,334 @@
+{
+  "type": "collection.insomnia.rest/5.0",
+  "schema_version": "5.1",
+  "name": "Car dealership Api Collection",
+  "meta": {
+    "id": "wrk_b76852b8c5834117a054ec31d18ad6dc",
+    "created": 1797999648097,
+    "modified": 1797999648097,
+    "description": ""
+  },
+  "collection": [
+    {
+      "name": "Dealership",
+      "meta": {
+        "id": "fld_f71eb1b5907b4f62a50c400c954c57b3",
+        "created": 1797999673180,
+        "modified": 1797999673180,
+        "sortKey": -1797999673180,
+        "description": ""
+      },
+      "children": [
+        {
+          "url": "http://localhost:8087/api/dealerships",
+          "name": "01 - Get all dealership",
+          "meta": {
+            "id": "req_e57a5987d0b14e30bfc507897223ef21",
+            "created": 1797999652818,
+            "modified": 1798000364598,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1797999676115
+          },
+          "method": "GET",
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        },
+        {
+          "url": "http://localhost:8087/api/dealerships",
+          "name": "02 - Get Dealership By Id",
+          "meta": {
+            "id": "req_7e2221726b1749b596c5b0a51889bd1b",
+            "created": 1797999921939,
+            "modified": 1798000097967,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1797999921939
+          },
+          "method": "GET",
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        },
+        {
+          "url": "http://localhost:8087/api/dealerships",
+          "name": "03 - Create dealership",
+          "meta": {
+            "id": "req_92f4ccb07f234c40be5549f26a7c7f41",
+            "created": 1797999988164,
+            "modified": 1798000065868,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1797999988164
+          },
+          "method": "POST",
+          "body": {
+            "mimeType": "application/json",
+            "text": "{\n    \"name\": \"Philadelphia Auto Center\",\n    \"address\": \"123 Market Street, Philadelphia, PA\",\n    \"phone\": \"215-555-0100\"\n}"
+          },
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        },
+        {
+          "url": "http://localhost:8087/api/dealerships/1",
+          "name": "04 - Update Dealership",
+          "meta": {
+            "id": "req_5ace096df4e04f589427a6c42db497c4",
+            "created": 1798000151957,
+            "modified": 1798000182688,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1798000151957
+          },
+          "method": "PUT",
+          "body": {
+            "mimeType": "application/json",
+            "text": "{\n    \"name\": \"Philadelphia Premium Auto Center\",\n    \"address\": \"456 Market Street, Philadelphia, PA\",\n    \"phone\": \"215-555-0200\"\n}"
+          },
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        },
+        {
+          "url": "http://localhost:8087/api/dealerships/2",
+          "name": "05 - Delete Dealership",
+          "meta": {
+            "id": "req_637803cdb0d042c991fe550e62a51300",
+            "created": 1798000232246,
+            "modified": 1798000329298,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1798000232246
+          },
+          "method": "DELETE",
+          "body": {
+            "mimeType": "application/json",
+            "text": ""
+          },
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vehicles",
+      "meta": {
+        "id": "fld_4422ee6a2d4b40389c8c2032a62689d2",
+        "created": 1798000353892,
+        "modified": 1798000353892,
+        "sortKey": -1798000353892,
+        "description": ""
+      },
+      "children": [
+        {
+          "url": "http://localhost:8087/api/vehicles",
+          "name": "01 - Get all vehicles",
+          "meta": {
+            "id": "req_8042fdf2c4c74e608b70ff6c4d31e368",
+            "created": 1798000370281,
+            "modified": 1798000545029,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1798000370281
+          },
+          "method": "GET",
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        },
+        {
+          "url": "http://localhost:8087/api/vehicles/56378291463663",
+          "name": "02 - Get vehicle By Id",
+          "meta": {
+            "id": "req_8fd5a7dc55174a4aa455cc1c036ac584",
+            "created": 1798000484234,
+            "modified": 1798000550058,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1798000484234
+          },
+          "method": "GET",
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        },
+        {
+          "url": "http://localhost:8087/api/vehicles",
+          "name": "03 - Add vehicle",
+          "meta": {
+            "id": "req_19eee305189e495faaaeff60eb243915",
+            "created": 1798000556195,
+            "modified": 1798000644967,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1798000556195
+          },
+          "method": "POST",
+          "body": {
+            "mimeType": "application/json",
+            "text": "{\n    \"vin\": 78345612987654,\n    \"year\": 2024,\n    \"make\": \"BMW\",\n    \"model\": \"X5\",\n    \"vehicleType\": \"SUV\",\n    \"color\": \"Black\",\n    \"odometer\": 12000,\n    \"price\": 54999.99,\n    \"dealership\": null\n}"
+          },
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        },
+        {
+          "url": "http://localhost:8087/api/vehicles/78345612987654",
+          "name": "04 - Update Vehicle",
+          "meta": {
+            "id": "req_f5f5ab3f3cdf436cb2b7efdcf527279f",
+            "created": 1798000670325,
+            "modified": 1798000739315,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1798000670325
+          },
+          "method": "PUT",
+          "body": {
+            "mimeType": "application/json",
+            "text": "{\n    \"vin\": 78345612987654,\n    \"year\": 2024,\n    \"make\": \"BMW\",\n    \"model\": \"X5\",\n    \"vehicleType\": \"SUV\",\n    \"color\": \"White\",\n    \"odometer\": 15000,\n    \"price\": 51999.99,\n    \"dealership\": null\n}"
+          },
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        },
+        {
+          "url": "http://localhost:8087/api/vehicles/78345612987654",
+          "name": "05 - Delete Vehicle ",
+          "meta": {
+            "id": "req_457c432537f94ec0bca276a7232a5f71",
+            "created": 1798000771311,
+            "modified": 1798000801634,
+            "isPrivate": false,
+            "description": "",
+            "sortKey": -1798000771311
+          },
+          "method": "DELETE",
+          "settings": {
+            "renderRequestBody": true,
+            "encodeUrl": true,
+            "followRedirects": "global",
+            "cookies": {
+              "send": true,
+              "store": true
+            },
+            "rebuildPath": true
+          }
+        }
+      ]
+    }
+  ],
+  "cookieJar": {
+    "name": "Default Jar",
+    "meta": {
+      "id": "jar_f685d609c1d718a1e9da039eb4eee65ca5042ec8",
+      "created": 1797999648113,
+      "modified": 1797999648113
+    }
+  },
+  "environments": {
+    "name": "Base Environment",
+    "meta": {
+      "id": "env_f685d609c1d718a1e9da039eb4eee65ca5042ec8",
+      "created": 1797999648106,
+      "modified": 1797999648106,
+      "isPrivate": false
+    }
+  }
+}

@@ -18,8 +18,8 @@ public class DealershipService {
     public List<Dealership> getAllDealerships() {
         return dealershipRepository.findAll();
     }
-    public Optional<Dealership> getDealershipById(Long id) {
-        return dealershipRepository.findById(id);
+    public Optional<Dealership> getDealershipsById(Long dealershipId) {
+        return dealershipRepository.findById(dealershipId);
     }
     public Dealership addDealership(Dealership dealership) {
         return dealershipRepository.save(dealership);
