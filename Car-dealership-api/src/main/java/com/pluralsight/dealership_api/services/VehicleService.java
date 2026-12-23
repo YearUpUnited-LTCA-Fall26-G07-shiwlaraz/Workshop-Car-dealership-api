@@ -39,4 +39,39 @@ public class VehicleService {
         return false;
     }
 
+
+    public List<Vehicle> getVehiclesByMake(String make) {
+        return vehicleRepository.findByMakeIgnoreCase(make);
+    }
+    public List<Vehicle> getVehiclesByModel(String model) {
+        return vehicleRepository.findByModelIgnoreCase(model);
+    }
+
+    public List<Vehicle> getVehiclesByPrice(Double minPrice, Double maxPrice) {
+        if (minPrice != null && maxPrice != null) {
+            return vehicleRepository.findByPriceBetween(minPrice, maxPrice);
+        }
+        if (minPrice != null) {
+            return vehicleRepository.findByPriceGreaterThanEqual(minPrice);
+        }
+        if (maxPrice != null) {
+            return vehicleRepository.findByPriceLessThanEqual(maxPrice);
+        }
+        return vehicleRepository.findAll();
+    }
+    public List<Vehicle> getVehiclesByYear(Integer minYear, Integer maxYear) {
+        if (minYear != null && maxYear != null) {
+            return vehicleRepository.findByYearBetween(minYear, maxYear);
+
+        }
+        if (minYear != null) {
+            return vehicleRepository.findByYearGreaterThanEqual(minYear);
+        }
+        if (maxYear != null) {
+            return vehicleRepository.findByYearLessThanEqual(maxYear);
+        }
+        return vehicleRepository.findAll();
+    }
+
+
 }
